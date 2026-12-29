@@ -6,7 +6,7 @@
 
 ## Избранный проект
 
-**[ai-support-platform](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform)** — завершённая платформа бота-магазина. Ассистент отвечает по базе знаний, оформляет записи и передаёт сложные обращения оператору.
+**[ai-support-platform](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform)** · [Демо с кодом](https://github.com/Daniilbyr/ai-support-platform) — завершённая платформа бота-магазина. Ассистент отвечает по базе знаний, оформляет записи и передаёт сложные обращения оператору.
 
 ## Примеры реализации
 

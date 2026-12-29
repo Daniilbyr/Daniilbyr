@@ -22,6 +22,12 @@
 - Развёртывание приложений в Docker на VPS.
 - Хранение данных в PostgreSQL.
 
+## Избранные проекты
+
+- [ai-support-platform](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform) — бот-магазин с ответами по базе знаний, записью и передачей сложных вопросов оператору.
+- [tma-cabinet-demo](https://github.com/Daniilbyr/tma-cabinet-demo) — демо личного кабинета Telegram Mini App на React и TypeScript.
+- [Портфолио](https://github.com/Daniilbyr/portfolio) — описание кейсов и процесса работы.
+
 ## Связаться
 
 [Telegram — @xarpback](https://t.me/xarpback)

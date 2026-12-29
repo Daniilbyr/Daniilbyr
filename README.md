@@ -1,37 +1,33 @@
 # Telegram-боты и ИИ-ассистенты на Python
 
-Разрабатываю Telegram-ботов и ИИ-ассистентов на Python. Создаю ботов для общения с клиентами, записи на услуги и работы с базой знаний.
+Разрабатываю решения для клиентских диалогов, записи на услуги и работы с корпоративными базами знаний. Проектирую сценарии Telegram-ботов и подключаю внешние API и модели ИИ.
 
-Веду проект от архитектуры и интеграций до развёртывания на VPS. Заказчик получает код в репозитории, пример файла `.env`, инструкцию по запуску и поддержку после сдачи.
+Веду разработку от архитектуры до развёртывания в Docker на VPS. Передаю исходный код, пример конфигурации, инструкцию по запуску и поддерживаю проект после сдачи.
+
+## Избранный проект
+
+**[ai-support-platform](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform)** — завершённая платформа бота-магазина. Ассистент отвечает по базе знаний, оформляет записи и передаёт сложные обращения оператору.
+
+## Примеры реализации
+
+| Проект | Назначение |
+| --- | --- |
+| [Telegram Knowledge Assistant](https://github.com/Daniilbyr/telegram-knowledge-assistant) | Бот на aiogram 3 с поиском по базе знаний и сценарием записи |
+| [Booking Service API](https://github.com/Daniilbyr/booking-service-api) | API записи на FastAPI с PostgreSQL |
+| [Telegram Mini App](https://github.com/Daniilbyr/tma-cabinet-demo) | Демо личного кабинета на React и TypeScript |
 
 ## Стек
 
-- Python
-- aiogram 3
-- FastAPI
-- PostgreSQL
-- Docker
-- GigaChat / YandexGPT
-- RAG
-- VPS / Yandex Cloud
+- Python, aiogram 3, FastAPI
+- PostgreSQL, Docker, VPS / Yandex Cloud
+- RAG, GigaChat, YandexGPT
 
 ## Что делаю
 
-- Telegram-боты на aiogram 3 с FSM и интеграциями с API.
-- ИИ-ассистенты с ответами по базе знаний на основе RAG.
-- Развёртывание приложений в Docker на VPS.
-- Хранение данных в PostgreSQL.
-
-## Избранные проекты
-
-- [Telegram Knowledge Assistant](https://github.com/Daniilbyr/telegram-knowledge-assistant) — бот на aiogram 3 с поиском по базе знаний, передачей оператору и сценарием записи.
-- [Booking Service API](https://github.com/Daniilbyr/booking-service-api) — сервис записи на FastAPI с PostgreSQL и тестами.
-
-
-- [ai-support-platform](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform) — бот-магазин с ответами по базе знаний, записью и передачей сложных вопросов оператору.
-- [tma-cabinet-demo](https://github.com/Daniilbyr/tma-cabinet-demo) — демо личного кабинета Telegram Mini App на React и TypeScript.
-- [Портфолио](https://github.com/Daniilbyr/portfolio) — описание кейсов и процесса работы.
+- Telegram-боты с пошаговыми сценариями и интеграциями с API.
+- ИИ-ассистенты с ответами по базе знаний и передачей обращения оператору.
+- Сервисы на FastAPI, хранение данных в PostgreSQL и развёртывание на VPS.
 
 ## Связаться
 
-[Telegram — @xarpback](https://t.me/xarpback)
+[Telegram — @xarpback](https://t.me/xarpback) · [Портфолио](https://github.com/Daniilbyr/portfolio)

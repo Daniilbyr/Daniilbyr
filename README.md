@@ -1,22 +1,8 @@
 # Telegram-боты и ИИ-ассистенты на Python
 
-Помогаю бизнесу обрабатывать входящие обращения в Telegram. Ассистент отвечает по базе знаний, принимает записи и передаёт сложные вопросы менеджеру.
+Разрабатываю ботов для входящих обращений. В одном диалоге клиент может найти ответ по базе знаний, записаться на услугу или перейти к менеджеру.
 
-Для проекта можно настроить недельный отчёт по сообщениям, созданным и отменённым записям, передачам оператору. Критерии приёмки и сроки ответа согласуем под процесс вашего бизнеса.
-
-## Посмотреть решение
-
-**[AI Support Platform](https://github.com/Daniilbyr/ai-support-platform)** — демонстрационная реализация с Telegram-ботом, API записи и передачей оператору.
-
-[Описание кейса](https://github.com/Daniilbyr/portfolio/tree/main/cases/ai-support-platform) · [Пример отчёта на тестовых данных](https://github.com/Daniilbyr/ai-support-platform/blob/main/docs/weekly-report-example.md)
-
-## Другие проекты
-
-| Проект | Назначение |
-| --- | --- |
-| [Telegram Knowledge Assistant](https://github.com/Daniilbyr/telegram-knowledge-assistant) | Поиск по базе знаний и сценарий записи |
-| [Booking Service API](https://github.com/Daniilbyr/booking-service-api) | API записи на FastAPI и PostgreSQL |
-| [Telegram Mini App](https://github.com/Daniilbyr/tma-cabinet-demo) | Демо личного кабинета на React и TypeScript |
+Начать знакомство можно с [AI Support Platform](https://github.com/Daniilbyr/ai-support-platform). Там есть код бота и API, локальный запуск и короткое демо. [В портфолио](https://github.com/Daniilbyr/portfolio) описан исходный кейс и отдельно отмечено, что показывает демонстрационная версия.
 
 ## Стек
 
@@ -24,10 +10,16 @@
 - PostgreSQL, Docker, VPS / Yandex Cloud
 - RAG, GigaChat, YandexGPT
 
-## Работа с заказчиком
+## Что делаю
 
-Проектирую сценарии, подключаю базу знаний и интеграции, развёртываю приложение. Передаю код, пример конфигурации и инструкцию. Поддержку и формат отчётности согласуем при обсуждении задачи.
+- Telegram-боты на aiogram 3 с пошаговыми сценариями и интеграциями с API
+- Ассистенты с поиском по базе знаний и передачей диалога оператору
+- API записи на PostgreSQL и развёртывание в Docker на VPS
 
-## Обсудить задачу
+## Как работаю
 
-[Предложение для бизнеса](https://github.com/Daniilbyr/portfolio/blob/main/offers/inbound-support.md) · [Telegram — @xarpback](https://t.me/xarpback)
+Сначала разбираем, какие обращения приходят и в какой момент нужен человек. Затем проектирую сценарии, пишу код и подключаю интеграции. При сдаче передаю репозиторий, пример `.env` и инструкцию по запуску. Поддержку обсуждаем отдельно.
+
+## Связаться
+
+[Telegram — @xarpback](https://t.me/xarpback)
